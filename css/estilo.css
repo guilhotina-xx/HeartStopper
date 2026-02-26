@@ -1,0 +1,75 @@
+.site {
+    background-color: #f5fff9;
+    color: #2f5d50;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    background-color: #b7e4c7;
+    padding: 20px;
+    font-family: Papyrus, serif;
+}
+
+.menu-link {
+    margin: 0 10px;
+    color: #1b4332;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.banner {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-texto {
+    background: rgba(0,0,0,0.4);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 20px;
+    font-family: Papyrus, serif;
+}
+
+.banner-home {
+    background-image: url("../img/banner3.jpg");
+}
+
+.banner-sobre {
+    background-image: url("../img/sobre3.jpg");
+}
+
+.banner-episodios {
+    background-image: url("../img/episodios.jpg");
+}
+
+.banner-galeria {
+    background-image: url("../img/sobre.jpg");
+}
+
+.banner-contato {
+    background-image: url("../img/galeria.jpg");
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.foto {
+    width: 220px;
+    border-radius: 15px;
+}
+
+.rodape {
+    background-color: #b7e4c7;
+    padding: 15px;
+    margin-top: 40px;
+    font-family: Papyrus, serif;
+}
